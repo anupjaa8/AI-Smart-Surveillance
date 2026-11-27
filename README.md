@@ -2,6 +2,26 @@
 
 An integrated Computer Vision application built with **Python, OpenCV, Ultralytics YOLO, Tesseract OCR, and Streamlit**. All image processing, segmentation, feature extraction, detection, motion analysis, object tracking, OCR, and smart alerting modules run together in a single interactive dashboard.
 
+## Project Screenshots
+
+### Dashboard
+![Dashboard](dashboard.png)
+
+### Uploading
+![Uploading](uploading.png)
+
+### Analyzing
+![Analyzing](analyzing.png)
+
+### Face Detection
+![Face detection](face_detection.png)
+
+### Motion Detection
+![Motion Detection](motion_detection.png)
+
+### Object Tracking
+![Object Tracking](object_tracking.png)
+
 ## System Architecture
 
 ```text
